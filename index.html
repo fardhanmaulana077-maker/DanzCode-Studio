@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DanzCode Studio | Jasa Web Paling Sat Set</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">DanzCode <span>Studio</span></div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Bikin Web Gak Pake <span class="gradient-text">Ribet!</span></h1>
+        <p>Kenapa harus di DanzCode? Karena kita anti-ghosting, hasil pixel perfect, dan pastinya bikin bisnis lo naik kelas. Gak jamannya lagi web lemot kayak siput! 🚀</p>
+    </section>
+
+    <section class="pricing">
+        <div class="container">
+            <div class="card" onclick="selectPackage('Basic')">
+                <h3>Basic</h3>
+                <div class="price">Rp 500k<span>/aja</span></div>
+                <ul>
+                    <li>1 Halaman Landing Page</li>
+                    <li>Mobile Responsive</li>
+                    <li>Free Domain .com (1th)</li>
+                    <li>Revisi 2x</li>
+                </ul>
+                <button class="btn-select">Pilih Paket</button>
+            </div>
+
+            <div class="card featured" onclick="selectPackage('Standard')">
+                <div class="badge">Best Seller</div>
+                <h3>Standard</h3>
+                <div class="price">Rp 1.2jt<span>/aja</span></div>
+                <ul>
+                    <li>5 Halaman Web</li>
+                    <li>SEO Friendly</li>
+                    <li>Integrasi WhatsApp</li>
+                    <li>Revisi 5x</li>
+                </ul>
+                <button class="btn-select">Pilih Paket</button>
+            </div>
+
+            <div class="card" onclick="selectPackage('Pro')">
+                <h3>Pro</h3>
+                <div class="price">Rp 2.5jt<span>/aja</span></div>
+                <ul>
+                    <li>E-Commerce Ready</li>
+                    <li>Premium Design</li>
+                    <li>Maintenance 3 Bulan</li>
+                    <li>Revisi Unlimited</li>
+                </ul>
+                <button class="btn-select">Pilih Paket</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="order-form">
+        <div class="form-container">
+            <h2>Order Sekarang, <span class="gradient-text">Gak Pake Lama</span></h2>
+            <div class="input-group">
+                <input type="text" id="nama" placeholder="Nama Lengkap Lo" required>
+            </div>
+            <div class="input-group">
+                <input type="number" id="hp" placeholder="No HP / WhatsApp" required>
+            </div>
+            <div class="input-group">
+                <select id="paket">
+                    <option value="" disabled selected>Pilih Paket Yang Mana?</option>
+                    <option value="Basic">Paket Basic</option>
+                    <option value="Standard">Paket Standard</option>
+                    <option value="Pro">Paket Pro</option>
+                </select>
+            </div>
+            <button class="btn-order" onclick="sendToWA()">Gas Pesan Sekarang!</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
